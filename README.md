@@ -120,14 +120,14 @@ InventoryHub-API/
 │   └── test/
 │       └── java/
 │           └── com/inventoryhub/inventoryhubapi/
-│               └── InventoryhubapiApplicationTests.java    # 
+│               └── InventoryhubapiApplicationTests.java    # Integration tests
 │
-├── .gitattributes                                          # 
-├── .gitignore                                              # 
-├── mvnw                                                    # 
-├── mvnw.cmd                                                # 
+├── .gitattributes                                          # Git attributes
+├── .gitignore                                              # Git ignore rules
+├── mvnw                                                    # Maven wrapper (Unix)
+├── mvnw.cmd                                                # Maven wrapper (Windows)
 ├── pom.xml                                                 # Maven dependencies and build config
-└── README.md                                               # 
+└── README.md                                               # Readme file
 ```
 
 ### Layer Responsibilities
